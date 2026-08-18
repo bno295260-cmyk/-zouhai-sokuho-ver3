@@ -1,0 +1,55 @@
+{
+  "lastUpdated": "2026-08-19",
+  "records": [
+    {
+      "id": "1",
+      "companyName": "スターゼン",
+      "tickerCode": "8043",
+      "decisionDate": "2026-08-13",
+      "announceTime": "12:15",
+      "priorDividend": 50,
+      "newDividend": 52,
+      "note": "27年3月期1Q、連結経常利益は前年同期比48.0%増。上期・下期の配当をそれぞれ25円→26円に増額修正（前期は年43円）。"
+    },
+    {
+      "id": "2",
+      "companyName": "パン・パシフィック・インターナショナルHD",
+      "tickerCode": "7532",
+      "decisionDate": "2026-08-18",
+      "announceTime": "15:30",
+      "priorDividend": 8.5,
+      "newDividend": 9.5,
+      "note": "26年6月期、連結経常利益は前期比12.0%増。年間配当を8.5円→9.5円に増額修正。27年6月期は10円を予想。"
+    },
+    {
+      "id": "3",
+      "companyName": "あいHD",
+      "tickerCode": "3076",
+      "decisionDate": "2026-08-19",
+      "announceTime": "",
+      "priorDividend": null,
+      "newDividend": null,
+      "note": ""
+    },
+    {
+      "id": "4",
+      "companyName": "日本リート投資法人",
+      "tickerCode": "3296",
+      "decisionDate": "2026-08-20",
+      "announceTime": "",
+      "priorDividend": null,
+      "newDividend": null,
+      "note": ""
+    },
+    {
+      "id": "5",
+      "companyName": "エクセレント投資法人",
+      "tickerCode": "8987",
+      "decisionDate": "2026-08-21",
+      "announceTime": "",
+      "priorDividend": null,
+      "newDividend": null,
+      "note": ""
+    }
+  ]
+}
